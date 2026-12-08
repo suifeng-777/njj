@@ -1,6 +1,6 @@
 {
   "version": 7,
-  "timestamp": 1796673397511,
+  "timestamp": 1796723191459,
   "appVersion": "",
   "source": "auto",
   "device": "app-android",
@@ -261,7 +261,7 @@
     "_migration": true
   },
   "complete": true,
-  "lastCompleteAt": 1796673397511,
+  "lastCompleteAt": 1796723191459,
   "secretsIncluded": false,
   "inProgress": false,
   "files": {
@@ -296,19 +296,24 @@
       "b": "bb27449d403afbb7752a2d98c1d9639e99ae7de2"
     },
     "_localStorage.json": {
-      "h": "g:77e98806fcd611e6cb7de29b78d105b72bc5fe0e",
+      "h": "g:2b75c9b298e0e92b3628385af2332aa9bf3b2d25",
       "gz": false,
-      "b": "77e98806fcd611e6cb7de29b78d105b72bc5fe0e"
+      "b": "2b75c9b298e0e92b3628385af2332aa9bf3b2d25"
     },
     "userPosts.json": {
       "h": "g:ad7bcf14c6b0e7f62e612b23bebd43c5ddd32d52",
       "gz": false,
       "b": "ad7bcf14c6b0e7f62e612b23bebd43c5ddd32d52"
     },
-    "userState.json": {
-      "h": "g:0b664252909be614aad85b8fdba479642e08630e",
+    "chatSettings.json": {
+      "h": "g:df13a5cff86d95170dcec258f7a42879275d3de4",
       "gz": false,
-      "b": "0b664252909be614aad85b8fdba479642e08630e"
+      "b": "df13a5cff86d95170dcec258f7a42879275d3de4"
+    },
+    "globalSettings.json": {
+      "h": "g:48ea55a60196616317c1560ce5f19ea561b269d0",
+      "gz": false,
+      "b": "48ea55a60196616317c1560ce5f19ea561b269d0"
     },
     "messages_chunk_0.json": {
       "h": "g:322808232f8348ccf37a54a729f527af97aa4768",
@@ -320,10 +325,10 @@
       "gz": false,
       "b": "36d114d36133f82aa8d1d8d3265588548ec37082"
     },
-    "globalSettings.json": {
-      "h": "g:4be387d5ac6328089d986e1cbf5bef824d85ed41",
+    "userState.json": {
+      "h": "g:5232f6b6123a94f364ee5c50c143425d305d5072",
       "gz": false,
-      "b": "4be387d5ac6328089d986e1cbf5bef824d85ed41"
+      "b": "5232f6b6123a94f364ee5c50c143425d305d5072"
     },
     "messages_chunk_2.json": {
       "h": "g:e5a724957abba93edfd27a7dccf524a423b08282",
@@ -339,11 +344,6 @@
       "h": "g:e1a2e8840165d2d2989fe0954c43d9f2ab8fe8c3",
       "gz": false,
       "b": "e1a2e8840165d2d2989fe0954c43d9f2ab8fe8c3"
-    },
-    "chatSettings.json": {
-      "h": "g:df13a5cff86d95170dcec258f7a42879275d3de4",
-      "gz": false,
-      "b": "df13a5cff86d95170dcec258f7a42879275d3de4"
     },
     "messages_chunk_5.json": {
       "h": "g:2f0b7d29224711d0af85c7a1d8bba012ea8c7534",
@@ -500,15 +500,15 @@
       "gz": false,
       "b": "757cb82a8e3a8768f30c043112eab0313c82fab6"
     },
-    "favorites.json": {
-      "h": "g:ecd6a96d4b6ba6cd942de0acb26606d0053de145",
-      "gz": false,
-      "b": "ecd6a96d4b6ba6cd942de0acb26606d0053de145"
-    },
     "messages_chunk_36.json": {
       "h": "g:e55cb3d01eb5ccc59c0dac3a13e07fd022d66c28",
       "gz": false,
       "b": "e55cb3d01eb5ccc59c0dac3a13e07fd022d66c28"
+    },
+    "favorites.json": {
+      "h": "g:ecd6a96d4b6ba6cd942de0acb26606d0053de145",
+      "gz": false,
+      "b": "ecd6a96d4b6ba6cd942de0acb26606d0053de145"
     },
     "memory.json": {
       "h": "g:4e907c60e45ae6ef59e36ed952e983376fa76afe",
@@ -1340,6 +1340,21 @@
       "gz": false,
       "b": "9c592f4d19a8ad9a47b00afa032220847e0562fc"
     },
+    "ttsAudio_chunk_149.json": {
+      "h": "g:c3ae69110d839257156fcfcba7332327c15e4c7f",
+      "gz": false,
+      "b": "c3ae69110d839257156fcfcba7332327c15e4c7f"
+    },
+    "ttsAudio_chunk_150.json": {
+      "h": "g:7ac168cde5bf5c6438da15d68bcc919d77c96ac0",
+      "gz": false,
+      "b": "7ac168cde5bf5c6438da15d68bcc919d77c96ac0"
+    },
+    "ttsAudio_chunk_151.json": {
+      "h": "g:bbf888bb3cd62dcc246113a2dc7b0434781bcd3f",
+      "gz": false,
+      "b": "bbf888bb3cd62dcc246113a2dc7b0434781bcd3f"
+    },
     "forumData.json": {
       "h": "g:cc412077a60a6089b2fc50c2e9abebbe1b88a2a8",
       "gz": false,
@@ -1365,25 +1380,25 @@
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
     },
-    "ttsAudio_chunk_149.json": {
-      "h": "g:c3ae69110d839257156fcfcba7332327c15e4c7f",
+    "xinsheng.json": {
+      "h": "g:90f54be5ddc2a0b91dbff8c2b9295ee3e15b5059",
       "gz": false,
-      "b": "c3ae69110d839257156fcfcba7332327c15e4c7f"
+      "b": "90f54be5ddc2a0b91dbff8c2b9295ee3e15b5059"
     },
-    "ttsAudio_chunk_150.json": {
-      "h": "g:7ac168cde5bf5c6438da15d68bcc919d77c96ac0",
+    "xinshengRounds.json": {
+      "h": "g:2a11a2887fbd4aa803e4bb9859e86ed2d9ca04d9",
       "gz": false,
-      "b": "7ac168cde5bf5c6438da15d68bcc919d77c96ac0"
+      "b": "2a11a2887fbd4aa803e4bb9859e86ed2d9ca04d9"
     },
     "pomodoroSessions.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
     },
-    "ttsAudio_chunk_151.json": {
-      "h": "g:bbf888bb3cd62dcc246113a2dc7b0434781bcd3f",
+    "couplesData.json": {
+      "h": "g:baace1b4a3285588c58624889fab9b98f46d7d26",
       "gz": false,
-      "b": "bbf888bb3cd62dcc246113a2dc7b0434781bcd3f"
+      "b": "baace1b4a3285588c58624889fab9b98f46d7d26"
     },
     "imageStore_chunk_0.json": {
       "h": "g:fe6ac7bc94ef407cdd5f17e219e42d32bdb14c88",
@@ -1394,11 +1409,6 @@
       "h": "g:fb22098d2763f1a0f3eb61d028b527e1eb985548",
       "gz": false,
       "b": "fb22098d2763f1a0f3eb61d028b527e1eb985548"
-    },
-    "xinsheng.json": {
-      "h": "g:90f54be5ddc2a0b91dbff8c2b9295ee3e15b5059",
-      "gz": false,
-      "b": "90f54be5ddc2a0b91dbff8c2b9295ee3e15b5059"
     },
     "imageStore_chunk_2.json": {
       "h": "g:661c2d292d51c74fb52347ba3b1f8e861985c915",
@@ -1430,11 +1440,6 @@
       "gz": false,
       "b": "952a877959b30de3182636422502f5151c1459b0"
     },
-    "couplesData.json": {
-      "h": "g:baace1b4a3285588c58624889fab9b98f46d7d26",
-      "gz": false,
-      "b": "baace1b4a3285588c58624889fab9b98f46d7d26"
-    },
     "imageStore_chunk_8.json": {
       "h": "g:1fbc02699a403ff7fb933139c6cd649fd5d99561",
       "gz": false,
@@ -1444,11 +1449,6 @@
       "h": "g:b0c8f09041b4d1f44c2864ed2592f0a4c6657612",
       "gz": false,
       "b": "b0c8f09041b4d1f44c2864ed2592f0a4c6657612"
-    },
-    "xinshengRounds.json": {
-      "h": "g:2a11a2887fbd4aa803e4bb9859e86ed2d9ca04d9",
-      "gz": false,
-      "b": "2a11a2887fbd4aa803e4bb9859e86ed2d9ca04d9"
     },
     "imageStore_chunk_10.json": {
       "h": "g:c9d1aa2c8a03346de4265c4e686aab957e8c92c8",
@@ -2165,6 +2165,11 @@
       "gz": false,
       "b": "b72eb5b34e0b2363059fb431124a5708a33474d0"
     },
+    "imageStore_chunk_153.json": {
+      "h": "g:fa86bced38988489cdeca9552eff1d76f38fdc38",
+      "gz": false,
+      "b": "fa86bced38988489cdeca9552eff1d76f38fdc38"
+    },
     "stickerStore_chunk_0.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
       "gz": false,
@@ -2290,6 +2295,11 @@
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
     },
+    "thinkingStore.json": {
+      "h": "g:311efa858d342c961594ca9ca5452f4824f0388a",
+      "gz": false,
+      "b": "311efa858d342c961594ca9ca5452f4824f0388a"
+    },
     "commitments.json": {
       "h": "g:6ce9b69a17d496f4e479a8e063369cbf62ef89ed",
       "gz": false,
@@ -2329,6 +2339,11 @@
       "h": "g:750fa9e77abd0194a9eac4f430dc51e9bc8b2a1c",
       "gz": false,
       "b": "750fa9e77abd0194a9eac4f430dc51e9bc8b2a1c"
+    },
+    "characterLifeState.json": {
+      "h": "g:be068a1e1f54d9fac8900cbbce6648af51445d1f",
+      "gz": false,
+      "b": "be068a1e1f54d9fac8900cbbce6648af51445d1f"
     },
     "fontStore_chunk_3.json": {
       "h": "g:3d10b97e3e1695c6b85cd4c156a00c6bcfbbc74d",
@@ -2384,6 +2399,11 @@
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
+    },
+    "rowFieldItems.json": {
+      "h": "g:0007b833efe9be4ffd07e0d30585b54aa5736f56",
+      "gz": false,
+      "b": "0007b833efe9be4ffd07e0d30585b54aa5736f56"
     },
     "coReadQuotes.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
@@ -2545,10 +2565,10 @@
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
     },
-    "characterLifeState.json": {
-      "h": "g:85ef14b9ae6415be6206c5c5356f48c603a65603",
+    "chatVariables.json": {
+      "h": "g:c0cfce7c1e70f4757600103cd85b60814d351054",
       "gz": false,
-      "b": "85ef14b9ae6415be6206c5c5356f48c603a65603"
+      "b": "c0cfce7c1e70f4757600103cd85b60814d351054"
     },
     "plugins.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
@@ -2560,10 +2580,10 @@
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
     },
-    "thinkingStore.json": {
-      "h": "g:311efa858d342c961594ca9ca5452f4824f0388a",
+    "assets.json": {
+      "h": "g:3fbf0e751600762df7b2aa3d4e15827c978977dc",
       "gz": false,
-      "b": "311efa858d342c961594ca9ca5452f4824f0388a"
+      "b": "3fbf0e751600762df7b2aa3d4e15827c978977dc"
     },
     "pluginAssets.json": {
       "h": "g:0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc",
@@ -2600,30 +2620,10 @@
       "gz": false,
       "b": "0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc"
     },
-    "imageStore_chunk_153.json": {
-      "h": "g:fa86bced38988489cdeca9552eff1d76f38fdc38",
-      "gz": false,
-      "b": "fa86bced38988489cdeca9552eff1d76f38fdc38"
-    },
     "_migration.json": {
       "h": "g:71bcc3457796fe981fbe27942a6048a6192c1dc4",
       "gz": false,
       "b": "71bcc3457796fe981fbe27942a6048a6192c1dc4"
-    },
-    "chatVariables.json": {
-      "h": "g:c0cfce7c1e70f4757600103cd85b60814d351054",
-      "gz": false,
-      "b": "c0cfce7c1e70f4757600103cd85b60814d351054"
-    },
-    "rowFieldItems.json": {
-      "h": "g:0007b833efe9be4ffd07e0d30585b54aa5736f56",
-      "gz": false,
-      "b": "0007b833efe9be4ffd07e0d30585b54aa5736f56"
-    },
-    "assets.json": {
-      "h": "g:3fbf0e751600762df7b2aa3d4e15827c978977dc",
-      "gz": false,
-      "b": "3fbf0e751600762df7b2aa3d4e15827c978977dc"
     }
   }
 }
